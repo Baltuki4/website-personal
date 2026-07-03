@@ -1,0 +1,30 @@
+# Baltasar Miguel Fenoll
+
+> Personal site of Baltasar Miguel Fenoll — data scientist and AI deployment
+> engineer working at the intersection of AI, data, and finance. Based in
+> Madrid, Spain (originally from Elche).
+
+## About
+
+- Turns AI into production tools: from whiteboard to working software.
+- Focus areas: finance & markets (risk, analytics), generative AI tooling,
+  teaching teams to adopt AI, math & physics foundations.
+- Education: M.Sc. Big Data Science (University of Navarra, 2024–25);
+  B.Sc. Mathematics & Physics (University of Granada, 2018–24).
+
+## Selected work
+
+- Voice Typer — dictation tool to type by talking instead of using the keyboard
+- AI Session Controller — control AI sessions across all your subscriptions from your phone
+- Lead Finder — finds and qualifies sales prospects
+- Social Media Manager — plans, writes, and schedules social media content
+- GenAI Enablement Program
+- Natural-Language Data Visualization
+- Self-Service Stress-Testing Launcher
+- AWS Workflow Automation Suite
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/baltasar-miguel-fenoll-20a362203/
+- GitHub: https://github.com/Baltuki4
+- Email: mrbaltuki@gmail.com
